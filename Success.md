@@ -1,4 +1,4 @@
-# Team Definition
+Team Definition:
 Success is being able to learn and apply the material to build a product that lives up to our vision in some way.
 
 | Category | 1 | 2 | 3 | 4 | 5 |
